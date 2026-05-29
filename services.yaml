@@ -1,0 +1,26 @@
+capture_snapshot:
+  target:
+    entity: {}
+
+set_privacy:
+  target:
+    entity: {}
+  fields:
+    enabled:
+      example: true
+
+set_motion:
+  target:
+    entity: {}
+  fields:
+    enabled:
+      example: true
+
+set_image_flip:
+  target:
+    entity: {}
+  fields:
+    hflip:
+      example: false
+    vflip:
+      example: false

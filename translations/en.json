@@ -1,0 +1,51 @@
+{
+  "title": "Thingino NG",
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured"
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "host": "Host",
+          "password": "Password",
+          "username": "Username"
+        }
+      }
+    }
+  },
+  "services": {
+    "capture_snapshot": {
+      "name": "Capture snapshot",
+      "description": "Trigger a snapshot capture on the device.",
+      "fields": {}
+    },
+    "set_privacy": {
+      "name": "Set privacy",
+      "description": "Enable or disable privacy mode for the selected camera.",
+      "fields": {
+        "enabled": {"name": "Enabled"}
+      }
+    },
+    "set_motion": {
+      "name": "Set motion",
+      "description": "Enable or disable motion detection for the selected camera.",
+      "fields": {
+        "enabled": {"name": "Enabled"}
+      }
+    },
+    "set_image_flip": {
+      "name": "Set image flip",
+      "description": "Set horizontal/vertical image flip for the selected camera.",
+      "fields": {
+        "hflip": {"name": "Horizontal"},
+        "vflip": {"name": "Vertical"}
+      }
+    }
+  }
+}

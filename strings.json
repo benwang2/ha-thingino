@@ -1,0 +1,50 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]"
+    },
+    "error": {
+      "cannot_connect": "[%key:common::config_flow::error::cannot_connect%]",
+      "invalid_auth": "[%key:common::config_flow::error::invalid_auth%]",
+      "unknown": "[%key:common::config_flow::error::unknown%]"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "host": "[%key:common::config_flow::data::host%]",
+          "password": "[%key:common::config_flow::data::password%]",
+          "username": "[%key:common::config_flow::data::username%]"
+        }
+      }
+    }
+  },
+  "services": {
+    "capture_snapshot": {
+      "description": "Trigger a snapshot capture on the device.",
+      "fields": {},
+      "name": "Capture snapshot"
+    },
+    "set_image_flip": {
+      "description": "Set horizontal/vertical image flip for the selected camera.",
+      "fields": {
+        "hflip": { "name": "Horizontal" },
+        "vflip": { "name": "Vertical" }
+      },
+      "name": "Set image flip"
+    },
+    "set_motion": {
+      "description": "Enable or disable motion detection for the selected camera.",
+      "fields": {
+        "enabled": { "name": "Enabled" }
+      },
+      "name": "Set motion"
+    },
+    "set_privacy": {
+      "description": "Enable or disable privacy mode for the selected camera.",
+      "fields": {
+        "enabled": { "name": "Enabled" }
+      },
+      "name": "Set privacy"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "services": {
+    "capture_snapshot": { "service": "mdi:camera" },
+    "set_image_flip": { "service": "mdi:flip-horizontal" },
+    "set_motion": { "service": "mdi:run" },
+    "set_privacy": { "service": "mdi:account-off" }
+  }
+}
