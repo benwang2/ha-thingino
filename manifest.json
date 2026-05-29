@@ -1,0 +1,16 @@
+{
+  "domain": "thingino",
+  "name": "thingino",
+  "codeowners": ["@benwang2"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/home-assistant/core/tree/dev/homeassistant/components/thingino",
+  "homekit": {},
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "quality_scale": "bronze",
+  "requirements": [],
+  "ssdp": [],
+  "version": "0.1.0",
+  "zeroconf": []
+}
