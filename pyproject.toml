@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thingino-integration"
+version = "0.1.0"
+description = "Minimal development workspace for the Thingino Home Assistant integration"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.mypy]
+python_version = "3.13"
+ignore_missing_imports = true
+warn_unused_ignores = true
+show_error_codes = true
